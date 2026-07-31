@@ -11,16 +11,16 @@ description: >-
 **AFF Execution Synthesis:** Monolithic execution payload integrating core engine mechanics, universal constraints, and domain-specific topological references into a self-contained context anchor.
 
 ### Structural Index
-* ## Trigger Matrix
-* ## Core Properties
-* ## Core Engine Execution Pipeline
-* ## Universal Formatting Constraints
-* ## Node Formatting Templates
-* ## Domain Reference: Software & Code Topology
-* ## Domain Reference: Strategy & Operational Topology
-* ## Domain Reference: Empirical & Academic Topology
-* ## Domain Reference: Narrative & Prose Topology
-* ## Universal Fallback Anchors
+* Trigger Matrix
+* Core Properties
+* Core Engine Execution Pipeline
+* Universal Formatting Constraints
+* Node Formatting Templates
+* Domain Reference: Software & Code Topology
+* Domain Reference: Strategy & Operational Topology
+* Domain Reference: Empirical & Academic Topology
+* Domain Reference: Narrative & Prose Topology
+* Universal Fallback Anchors
 
 ***
 
