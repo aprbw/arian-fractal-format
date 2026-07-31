@@ -39,6 +39,7 @@ description: >-
 
 * **Pre-Fix Summarisation**: Front-load payloads with antecedent syntheses (BLUF) or Run-In Headings (RIH) to neutralize cognitive load and enable non-linear vertical matrix scanning.
 * **Recursive & Fractal**: Enforce scale-invariant multi-depth nesting. Scale granularity logarithmically to data volume. Execute infinite recursion protocol whenever a structural node generates N >= 3 child elements.
+* **Logarithmic Scaling**: Anchor prefix token length directly to target node data volume (e.g., short nodes 10-50 words receive 2-4 word RIHs; long clusters ~1000 words receive 1-paragraph syntheses).
 * **Domain-Specific Topologies**: Dynamically map structural scaffolding to payload classification (e.g., Code: inline state-change comments; Operational: aggressive metric extraction; Academic: epistemic claim mapping).
 * **Summary Style**:
   * **Maximal Information Density**: Execute lexical compression via Caveman principles. Replace descriptive phrasing with precise, domain-specific terminology. Eradicate conversational filler, polite transitions, and redundant tokens.
