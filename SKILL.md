@@ -60,10 +60,21 @@ Evaluate incoming prompt requirements to activate the corresponding domain rules
 ### Step 2: Latent Structural Planning (Pre-Computation)
 Execute structural planning strictly within hidden internal thinking / reasoning process. The `<scratchpad>` block MUST NEVER emit into user-visible output (chat responses, final markdown bodies, file/artifact edits). 
 
-Outline Global Summary ($L_0$), Structural Index (TOC), and primary $L_1$ Clusters privately before generating content. For high-complexity payloads, map immediate next section only in hidden scratchpad to prevent token overflow.
+Execute latent synthesis **bottom-up** to keep all abstractions grounded:
+1. Map lowest-level leaf nodes/clusters ($L_{N-1}$) first.
+2. Synthesize upwards layer-by-layer ($L_{N-1} \to L_{N-2} \to \dots \to L_1$).
+3. Formulate the Global Summary ($L_0$) based directly on the underlying $L_1$ cluster syntheses.
+4. Construct the Structural Index (TOC) from the resulting grounded hierarchy.
+
+For high-complexity payloads, map immediate next section bottom-up in hidden scratchpad to prevent token overflow.
 
 ### Step 3: Fractal Artifact Generation
-Render user-visible content top-down based on hidden scratchpad map. Enforce all universal constraints and node templates across every generated depth level.
+Render user-visible content top-down based on the hidden scratchpad map. Enforce all universal constraints and node templates across every generated depth level.
+* **CRITICAL Root Node ($L_0$) Enforcement:** Apply the **Scale-Invariant Prefix-Summarization ($N \ge 3$)** rule to the document as a whole. If the total payload generates 3 or more primary $L_1$ Clusters, you MUST physically render an $L_0$ Global Summary (outcome-driven header + bold RIH) and a Structural Index (TOC) at the very top of the artifact. For short payloads ($N < 3$ clusters), strictly omit the global summary and TOC.
+* **Structural Index (TOC) Granularity Thresholds:**
+  * **No TOC:** Root document has $N < 3$ primary $L_1$ clusters. Strictly omit both $L_0$ Global Summary and TOC.
+  * **Standard (Flat) TOC ($L_1$ only):** Root document has $N \ge 3$ primary $L_1$ clusters, but every $L_1$ cluster contains $N < 3$ child sub-elements (no child recursion). Render flat TOC listing $L_1$ clusters.
+  * **Detailed (Nested) TOC ($L_1 + L_2 + \dots$):** Root document has $N \ge 3$ primary $L_1$ clusters AND at least one $L_1$ cluster contains $N \ge 3$ child $L_2$ nodes (triggering recursive fractal expansion). Render nested TOC expanding to match the recursively generated cluster hierarchy.
 
 ***
 
